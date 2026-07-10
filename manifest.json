@@ -1,0 +1,37 @@
+{
+  "business": "Talley's Florist",
+  "vertical": "retail",
+  "category": "Florist",
+  "city": "Gastonia NC",
+  "slug": "talley-s-florist",
+  "art_direction": "Indigo specialty shop; modern retail sans",
+  "theme_key": "shop-indigo",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#12141A",
+    "paper": "#F7F5F1",
+    "accent": "#4F46E5",
+    "secondary": "#F59E0B"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(704) 865-1234",
+    "address": "117 S Broad St, Gastonia NC 28052",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
